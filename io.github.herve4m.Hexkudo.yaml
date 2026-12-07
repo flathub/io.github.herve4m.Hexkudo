@@ -1,3 +1,4 @@
+---
 id: io.github.herve4m.Hexkudo
 runtime: org.gnome.Platform
 runtime-version: "51"
@@ -19,5 +20,5 @@ modules:
       - -Ddevelopment=false
     sources:
       - type: archive
-        url: https://github.com/herve4m/hexkudo/releases/download/0.1.0/hexkudo-0.1.0.tar.xz
-        sha256: 6985f2757367da415f0200958ced8f4076a240d78fe87a7bc073509d54765949
+        url: https://github.com/herve4m/hexkudo/releases/download/0.1.1/hexkudo-0.1.1.tar.xz
+        sha256: a9488cd9c39d7848f44d9cc18dcad2bb79b1bd9f2a65c13d7422ef7c9d778d65
